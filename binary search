@@ -1,0 +1,30 @@
+print('Binary Search Algorithm')
+print('-'*30)
+
+print('think of a number between 1 to 100!')
+print('I will guess it. just tell me -bigger/ smaller / found')
+
+
+low=1
+high=100
+tries=0
+
+while True:
+    mid= (low+high)//2
+    tries+=1
+    print(f'is your number {mid}')
+
+    ans=input('tell me- bigger/ smaller / found: ').lower()
+
+    if ans== 'found':
+        print(f'Yayy! I found it your number is {mid}')
+        print(f'Total tries: {tries}')
+        break
+
+    elif ans=='bigger':
+        low=mid+1
+
+    else:
+        high=mid-1
+
+    
